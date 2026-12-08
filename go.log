@@ -1,0 +1,17 @@
+"full_name": "1433223-ren/naifrog-christmas-tree"
+To https://github.com/1433223-ren/naifrog-christmas-tree.git
+ * [new branch]      main -> main
+Branch 'main' set up to track remote branch 'main' from 'origin'.
+{
+  "url": "https://api.github.com/repos/1433223-ren/naifrog-christmas-tree/pages",
+  "status": null,
+  "cname": null,
+  "custom_404": false,
+  "html_url": "https://1433223-ren.github.io/naifrog-christmas-tree/",
+  "build_type": "legacy",
+  "source": {
+    "branch": "main",
+    "path": "/"
+  },
+  "p
+PUSH_OK
